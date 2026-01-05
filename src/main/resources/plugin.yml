@@ -1,0 +1,22 @@
+name: Heckers GUIs
+version: '1.0-SNAPSHOT'
+main: net.heckerdev.heckersGUIs.HeckersGUIs
+api-version: '1.21'
+prefix: HeckersGUIs
+load: STARTUP
+authors: [ HeckerDev, Hecker_01 ]
+website: https://heckerdev.net
+commands:
+  heckersguis:
+    description: Main command for Heckers GUIs plugin
+    usage: /<command> [subcommand]
+    aliases: [hguis, hg]
+    permission: heckersguis.command
+    permission-message: You do not have permission to use this command.
+permissions:
+  heckersguis.command:
+    description: Allows use of the /heckersguis command
+    default: true
+  heckersguis.admin:
+    description: Allows access to admin features of Heckers GUIs
+    default: op
